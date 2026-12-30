@@ -1,4 +1,4 @@
-# Visualizador de arquitetura DeepCalib
+# VISUALIZADOR DE ARQUITETURA DEEPCALIB
 
 Aplicação Python que carrega um modelo Keras compatível e produz um **diagrama em blocos** da sua arquitetura. O exemplo foi elaborado para uma rede de regressão inspirada no DeepCalib, com extrator InceptionV3 e duas saídas para parâmetros de câmera.
 
@@ -51,8 +51,8 @@ O arquivo de modelo **não está incluído** neste repositório. Providencie uma
 Clone o repositório e crie um ambiente virtual:
 
 ```powershell
-git clone https://github.com/fabianofcn/visualizador-arquitetura-deepcalib.git
-cd visualizador-arquitetura-deepcalib
+git clone https://github.com/fabianofcn/VISUALIZADOR-ARQUITETURA-DEEPCALIB.git
+cd VISUALIZADOR-ARQUITETURA-DEEPCALIB
 py -3.10 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
