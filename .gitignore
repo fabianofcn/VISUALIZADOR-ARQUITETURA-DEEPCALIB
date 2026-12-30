@@ -4,4 +4,4 @@ __pycache__/
 *.h5
 *.hdf5
 *.keras
-arquitetura_gerada.png
+generated_architecture.png
