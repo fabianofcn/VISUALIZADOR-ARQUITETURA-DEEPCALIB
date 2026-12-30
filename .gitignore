@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.h5
+*.hdf5
+*.keras
+arquitetura_gerada.png
